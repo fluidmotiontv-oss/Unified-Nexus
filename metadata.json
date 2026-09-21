@@ -1,0 +1,6 @@
+{
+  "name": "Unified Nexus",
+  "description": "A sovereign AI workstation synthesizing temporal computing, fintech visualization, and autonomous defense into a cohesive high-leverage nexus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
